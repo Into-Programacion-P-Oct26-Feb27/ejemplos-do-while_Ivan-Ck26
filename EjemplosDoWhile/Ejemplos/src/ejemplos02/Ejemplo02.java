@@ -42,6 +42,12 @@ public class Ejemplo02 {
                     bandera = false;
                     break;
             }
+            /*
+            o que hace ese switch es pasar lo que escribiste a minúsculas y 
+            revisar si pusiste s, si, yes o y. Si coincide con alguna, 
+            cambia bandera a false para cortar el ciclo; si escribiste otra cosa, 
+            bandera se queda en true y te vuelve a pedir otra nota.
+            */
 
         } while (bandera); // (bandera==true)
 
